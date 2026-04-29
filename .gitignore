@@ -1,0 +1,10 @@
+# C++ build artifacts
+server/build/
+*.o
+*.exe
+
+# Python artifacts
+__pycache__/
+*.pyc
+venv/
+.env
